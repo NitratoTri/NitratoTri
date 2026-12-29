@@ -6,6 +6,18 @@ I have one year of experience combining programming with face-to-face customer s
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablodao/)
 
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=NitratoTri&theme=radical&hide_border=false" alt="GitHub commit streak" />
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=NitratoTri&show_icons=true&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitratoTri&layout=compact&theme=radical&hide_border=false" alt="Top languages" />
+  <br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NitratoTri&theme=redical" alt="Contribution graph" />
+</p>
+
 ## 🚀 Featured: Developer Lab
 
 [**NitratoTris Developer Lab**](https://github.com/NitratoTri/NitratoTris-Developer-Lab) is my practice portfolio: backend, frontend, databases, command-line tools and algorithm challenges, with tests and documentation. Some of it is built with AI assistance.
@@ -33,7 +45,3 @@ I have one year of experience combining programming with face-to-face customer s
 ## 🌐 Languages
 
 Spanish (native) · English (advanced)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitratoTri&layout=compact&theme=radical" alt="Top languages" />
-</p>
