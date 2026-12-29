@@ -1,70 +1,39 @@
-# 👋 Hi there! I'm Pablo, also known as NitratoTri
+# Hi, I'm Pablo (NitratoTri) 👋
 
-Welcome to my GitHub profile! I'm a student in cross-platform application development at **Cesur** with big aspirations to become a **Full Stack Developer**. 🌐 Always on the lookout for new knowledge and the chance to create amazing projects.
+**DAM graduate, now studying Web Development (DAW) and Computer Engineering.** I want to grow as a Full Stack Developer.
 
----
+I have one year of experience combining programming with face-to-face customer service.
 
-## 💫 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablodao/)
 
-- 🔭 **Currently working on** several projects, including a blogging platform in Spring Boot, a notepad app in PyQt, and a task manager in React.
-- 👯 **Open to collaborating on** unique and challenging projects. If there’s a new language or framework involved, I'm ready to learn it!
-- 🤝 **Seeking knowledge** in areas like AI, creative new features, and global tools for developers.
-- 🌱 **Currently studying** for the Oracle Java Certification, advancing in **Spring Boot**, and improving my skills in **React**.
-- ⚡ **Fun fact**: I work hard, hit the gym daily, and still make time to go out on weekends! 🕺
-- 🌐 **Languages**: I'm a native Spanish speaker with advanced English proficiency.
+## 🚀 Featured: Developer Lab
 
-<br>
+[**NitratoTris Developer Lab**](https://github.com/NitratoTri/NitratoTris-Developer-Lab) is my practice portfolio: backend, frontend, databases, command-line tools and algorithm challenges, with tests and documentation. Some of it is built with AI assistance.
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [SupportDesk API](https://github.com/NitratoTri/NitratoTris-Developer-Lab/tree/HEAD/projects/java/supportdesk-api) | REST API for support tickets, with validation, filtering and pagination | Java 21, Spring Boot, PostgreSQL, Docker |
+| [SupportDesk Dashboard](https://github.com/NitratoTri/NitratoTris-Developer-Lab/tree/HEAD/projects/angular/supportdesk-dashboard) | Web panel for the API above | Angular 20, TypeScript |
+| [Inventory Operations DB](https://github.com/NitratoTri/NitratoTris-Developer-Lab/tree/HEAD/projects/sql/inventory-operations-db) | Multi-warehouse stock tracking with transactional rules | PostgreSQL, triggers |
+| [LogLens](https://github.com/NitratoTri/NitratoTris-Developer-Lab/tree/HEAD/projects/python/loglens) | CLI that summarizes JSON Lines application logs | Python |
 
 ## 🛠️ Tech Stack
 
-I work with a variety of technologies across the backend, frontend, and DevOps. Here’s a snapshot:
+- **Backend:** Java, Spring Boot, Python, Kotlin
+- **Frontend:** TypeScript, JavaScript, Angular, React, HTML, CSS, Sass
+- **Data:** PostgreSQL, MySQL
+- **Tools and automation:** Git, GitHub Actions, Docker, n8n, IntelliJ IDEA, Android Studio
 
-| **Backend**         | **Frontend**              | **Databases**       | **Development Tools**       |
-|---------------------|---------------------------|----------------------|-----------------------------|
-| Python 🐍           | HTML & CSS 🌐             | MySQL 🗄️            | Git & GitHub 🐙             |
-| Java ☕             | JavaScript & TypeScript 🛠 | SQL 🧑‍💻             | IntelliJ IDEA 🖥️          |
-| Spring Boot 🌱      | React ⚛️                   |           | Android Studio 📱           |
-| Kotlin 📱         | Sass 🎨                    |          | Trello 📋                   |
-|         |                           |                      | PyQt6 🎨                    |
+## 🌱 Currently
 
----
+- Going deeper into Spring Boot and React
+- Preparing for the Oracle Java Certification
+- Building automations with n8n, including a custom voice-response agent
 
-## 📚 Currently Learning
+## 🌐 Languages
 
-I'm always eager to expand my skills. These are some areas I’m diving into at the moment:
-
-- **React** (exploring Hooks and complex state management with Redux)
-- **Spring Boot** projects and preparing for the Oracle Java Certification
-
-
----
-
-## 📈 GitHub Stats
+Spanish (native) · English (advanced)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NitratoTri&show_icons=true&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NitratoTri&theme=radical&hide_border=false" alt="GitHub Streak" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitratoTri&layout=compact&theme=radical&hide_border=false" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitratoTri&layout=compact&theme=radical" alt="Top languages" />
 </p>
-
----
-
-## ✍️ Random Dev Quote
-
-> ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-## 🌐 Socials
-
-Connect with me online:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablodao/)
- 
----
-
-[![](https://visitcount.itsvg.in/api?id=NitratoTri&label=Profile%20Views&icon=5&pretty=true)](https://visitcount.itsvg.in)
